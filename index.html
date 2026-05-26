@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./css/site.css" rel="stylesheet" />
+    <script src="./scripts/common.js" defer></script>
+    <script src="./scripts/exo1.js" defer></script>
+    <script src="./scripts/exo2.js" defer></script>
+    <script src="./scripts/exo3.js" defer></script>
+    <script src="./scripts/exo4.js" defer></script>
+    <script src="./scripts/exo5.js" defer></script>
+    <script src="./scripts/exoBonus.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <div class="container">
+            <h1>La table de multiplication</h1>
+        </div>
+        <div class="container">
+            <label for="inputTableValue">Quelle table voulez-vous? :</label>
+            <input type="text" id="inputTableValue" name="inputTableValue" />
+        </div>
+        <div class="container">
+            <button id="btnExo1">Lancer</button>
+        </div>        
+        <div class="container">
+            <table >
+                <thead>
+                    <tr>
+                        <th>Calcul</th>
+                        <th>Réponse</th>
+                    </tr>
+                </thead>
+                <tbody id="exo1TBody">
+
+                </tbody>     
+            </table>
+        </div>
+    </div>
+    <!-- x premiers Nombre premiers -->
+    <div>
+        <div class="container">
+            <h1>Les nombres premiers</h1>
+        </div>
+        <div class="container">
+            <label for="inputPrimeCount">Combien en voulez-vous? :</label>
+            <input type="text" id="inputPrimeCount" name="inputPrimeCount" />
+        </div>
+        <div class="container">
+            <button id="btnExo2">Lancer</button>
+        </div>        
+        <div class="container">
+            <ul id="exo2Ul">
+            </ul>
+        </div>
+    </div>
+    <!-- Convertisseur de base 10 à base x -->
+    <div>
+        <div class="container">
+            <h1>Convertisseur de base 10 à base (2, 8 ou 16)</h1>
+        </div>
+        <div class="container">
+            <label for="base10Number">Quel nombre voulez-vous convertir? :</label>
+            <input type="text" id="base10Number" name="base10Number" />
+        </div>
+        <div class="container">
+            <label for="exo3BaseSelect">vers quelle base? :</label>
+            <select id="exo3BaseSelect">
+                <option value="2">Base 2</option>
+                <option value="8">Base 8</option>
+                <option value="16">Base 16</option>
+            </select>
+        </div>
+        <div class="container">
+            <button id="btnExo3">Lancer</button>
+        </div>        
+        <div class="container">
+            <input id="exo3Result" readonly />
+        </div>
+    </div>
+    <!-- Convertisseur de base (2, 8, 16) à base 10 -->
+    <div>
+        <div class="container">
+            <h1>Convertisseur de base (2, 8, 16) à base 10</h1>
+        </div>
+        <div class="container">
+            <label for="baseXNumber">Quel nombre voulez-vous convertir? :</label>
+            <input type="text" id="baseXNumber" name="baseXNumber" />
+        </div>
+        <div class="container">
+            <label for="exo4BaseSelect">De quelle base? :</label>
+            <select id="exo4BaseSelect">
+                <option value="2">Base 2</option>
+                <option value="8">Base 8</option>
+                <option value="16">Base 16</option>
+            </select>
+        </div>
+        <div class="container">
+            <button id="btnExo4">Lancer</button>
+        </div>        
+        <div class="container">
+            <input id="exo4Result" readonly />
+        </div>
+    </div>
+    <!-- Addition Old School -->
+    <div>
+        <div class="container">
+            <h1>Addition Old School</h1>
+        </div>
+        <div class="container">
+            <label for="AddNombre1">Valeur 1 :</label>
+            <input type="text" id="AddNombre1" name="AddNombre1" />
+        </div>
+        <div class="container">
+            <label for="AddNombre2">Valeur 2 :</label>
+            <input type="text" id="AddNombre2" name="AddNombre2" />
+        </div>
+        <div class="container">
+            <button id="btnExo5">Lancer</button>
+        </div>        
+        <div class="container">
+            <input id="exo5Result" readonly />
+        </div>
+    </div>
+    <!-- Convertisseur de base x à base y -->
+    <div>
+        <div class="container">
+            <h1>Convertisseur de base x à base y</h1>
+        </div>
+        <div class="container">
+            <label for="baseFromNumber">Quel nombre voulez-vous convertir? :</label>
+            <input type="text" id="baseFromNumber" name="baseFromNumber" />
+        </div>
+        <div class="container">
+            <label for="exo6BaseFromSelect">De quelle base? :</label>
+            <select id="exo6BaseFromSelect">
+                
+            </select>
+        </div>
+        <div class="container">
+            <label for="exo6BaseToSelect">A quelle base? :</label>
+            <select id="exo6BaseToSelect">
+                
+            </select>
+        </div>
+        <div class="container">
+            <button id="btnExo6">Lancer</button>
+        </div>        
+        <div class="container">
+            <input id="exo6Result" readonly />
+        </div>
+    </div>
+</body>
+</html>
